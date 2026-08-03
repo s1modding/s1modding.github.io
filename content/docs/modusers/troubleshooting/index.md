@@ -39,6 +39,7 @@ This error indicates that the mod/plugin is in the wrong folder. Mods should be 
 If a mod isn't working, it might not be compatible with your version of the game. Check the mod's page for any updates or compatibility notes. If the mod is outdated, you may need to update it to a newer version that is compatible with your game version.
 Errors commonly seen with outdated mods include missing methods or types, which can be identified in the MelonLoader console/log.
 > HarmonyLib.HarmonyException: Patching exception in method null
+
 > System.MissingMethodException: Method not found: '...'
 
 ## IL2CPP/Mono mismatch
