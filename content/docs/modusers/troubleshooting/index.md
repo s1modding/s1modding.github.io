@@ -77,3 +77,9 @@ This error can appear eg. if the game was started twice. The system is trying to
 This error can appear if MelonLoader is unable to generate interop assemblies for the game. This can be resolved by either:
 - reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll` and installing MelonLoader again), or
 - deleting the `<game dir>\MelonLoader\Dependencies\Il2CppAssemblyGenerator\Cpp2IL\cpp2il_out` folder and `<game dir>\MelonLoader\Il2CppAssemblies` folder
+
+### MelonLoader console doesn't open, no mods working
+If the MelonLoader console doesn't open and the log file isn't created, it may indicate that MelonLoader cannot start.
+Try:
+- Reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll` and installing MelonLoader again)
+- Renaming `<game dir>\version.dll` to `<game dir>\winhttp.dll`. This is a known issue with some Windows versions. Alternative names for the file are available in the <a href="https://github.com/LavaGang/MelonLoader#proxies">MelonLoader README</a>.
