@@ -19,9 +19,13 @@ Official MelonLoader documentation can be found on the <a href="https://melonwik
 
 ### Automatic Installation
 
-Install a mod manager like [r2modman](https://thunderstore.io/c/schedule-i/p/ebkr/r2modman/), [Gale](https://thunderstore.io/c/schedule-i/p/Kesomannen/GaleModManager/) for Thunderstore mods or [Vortex](https://www.nexusmods.com/site/mods/1) for NexusMods mods. These mod managers should automatically install MelonLoader for you when you install your first mod or ask you to install it, if they can't do that.
+Install a mod manager like [SIMM](https://github.com/SirTidez/simm) for first-class support for Schedule I mods both from Thunderstore and Nexus, [r2modman](https://thunderstore.io/c/schedule-i/p/ebkr/r2modman/), [Gale](https://thunderstore.io/c/schedule-i/p/Kesomannen/GaleModManager/) for Thunderstore mods or [Vortex](https://www.nexusmods.com/site/mods/1) for NexusMods mods. These mod managers should automatically install MelonLoader for you when you install your first mod or ask you to install it, if they can't do that.
 
 ### Manual Installation
+
+Most mods that require MelonLoader will work with any 0.7.0+ version, but if issues arise, it is recommended to check the mod's page for any specific version requirements. If no specific version is mentioned, it is recommended to use the latest stable version of MelonLoader.
+
+0.7.1 may not work with some mods/setups, so it is recommended to avoid it - use 0.7.0 or 0.7.2+ instead.
 
 #### Windows
 
@@ -32,11 +36,13 @@ Following software is required to run MelonLoader:
 
 <li><a href="https://aka.ms/vs/16/release/vc_redist.x64.exe">Microsoft Visual C++ 2015-2019 Redistributable 64 Bit</a></li>
 <li><a href="https://dotnet.microsoft.com/en-us/download/dotnet/6.0#runtime-desktop-6.0.19">.NET Desktop Runtime 6.0 64 Bit</a></li>
+
+MelonLoader may be able to automatically install these dependencies for you, but if it fails, you can manually install them from the links above.
 {{< /alert >}}
 
 ##### Installing MelonLoader
 
-Download [MelonLoader 0.7.0](https://github.com/LavaGang/MelonLoader/releases/download/v0.7.0/MelonLoader.Installer.exe) and run it.
+Download [MelonLoader.Installer.exe](https://github.com/LavaGang/MelonLoader/releases) and run it.
 
 The installer should automatically detect your Schedule I installation. If it does not, you can manually select the game folder.
 Select the game folder of Schedule I, which is usually located at `C:\Program Files (x86)\Steam\steamapps\common\Schedule I`.
@@ -57,7 +63,7 @@ You can also do that with GUI (e.g. on Steam Deck) by opening the Discover app, 
 
 ##### Installing MelonLoader
 
-Download [MelonLoader 0.7.0](https://github.com/LavaGang/MelonLoader/releases/download/v0.7.0/MelonLoader.x64.zip) and extract it to the game's folder.
+Download [MelonLoader.x64.zip](https://github.com/LavaGang/MelonLoader/releases) and extract it to the game's folder.
 
 Your game folder should contain the `MelonLoader` folder and `version.dll` alongside game files like `Schedule I.exe`.
 

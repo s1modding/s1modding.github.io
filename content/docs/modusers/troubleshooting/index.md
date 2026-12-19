@@ -68,18 +68,19 @@ If MelonLoader fails to start, check the log files for any errors. See <a href="
 
 {{< figure src="assemblygenerr.png" alt="Error in Il2CppAssemblyGenerator" >}}
 This error can appear eg. if the game was started twice. The system is trying to access the same file, but a lock hasn't been released. This can be resolved by either:
-- reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll` and installing MelonLoader again), or
+- reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll`/`<game dir>\winhttp.dll` and installing MelonLoader again), or
 - deleting the `<game dir>\MelonLoader\Dependencies\Il2CppAssemblyGenerator\Cpp2IL\cpp2il_out` folder
 
 ### Error Generating Interop Assemblies
 > [ERROR] [Il2CppAssemblyGenerator] Error Generating Interop Assemblies!
 
 This error can appear if MelonLoader is unable to generate interop assemblies for the game. This can be resolved by either:
-- reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll` and installing MelonLoader again), or
+- upgrading to MelonLoader 0.7.4 or later, which does not suffer from this generation deadlock issue, or
+- reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll`/`<game dir>\winhttp.dll` and installing MelonLoader again), or
 - deleting the `<game dir>\MelonLoader\Dependencies\Il2CppAssemblyGenerator\Cpp2IL\cpp2il_out` folder and `<game dir>\MelonLoader\Il2CppAssemblies` folder
 
 ### MelonLoader console doesn't open, no mods working
 If the MelonLoader console doesn't open and the log file isn't created, it may indicate that MelonLoader cannot start.
 Try:
-- Reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll` and installing MelonLoader again)
-- Renaming `<game dir>\version.dll` to `<game dir>\winhttp.dll`. This is a known issue with some Windows versions. Alternative names for the file are available in the <a href="https://github.com/LavaGang/MelonLoader#proxies">MelonLoader README</a>.
+- Reinstalling MelonLoader (deleting the `<game dir>\MelonLoader` folder, `<game dir>\version.dll`/`<game dir>\winhttp.dll` and installing MelonLoader again)
+- Renaming `<game dir>\version.dll` to `<game dir>\winhttp.dll`. This is a known issue with some Windows versions. Alternative names for the file are available in the <a href="https://github.com/LavaGang/MelonLoader#proxies">MelonLoader README</a>. Alternatively, you can use/upgrade to MelonLoader 0.7.4, which ships with `winhttp.dll` instead of `version.dll` by default.
