@@ -13,16 +13,20 @@ The most important distinction in Schedule I modding is between ***IL2CPP*** and
 
 ## IL2CPP vs Mono
 Schedule I supports two different scripting backends: ***IL2CPP*** and **Mono**.
-They can be switched between by right-clicking the game in the Steam library, selecting **Properties**, and then choosing the desired backend under the **Betas** tab.
+They can be switched between by right-clicking the game in the Steam library, selecting **Properties**, and then choosing the desired backend under the **Game Versions & Betas** tab (called **Betas** in older Steam clients).
 ```ansi
-none = IL2CPP
+Default Public Version = IL2CPP
 beta = IL2CPP
+default-previous = IL2CPP
 alternate = Mono
 alternate-beta = Mono
+alternate-previous = Mono
 ```
-None here refers to the main branch of the game.
+Default Public Version is the main branch of the game. Older Steam clients called it None.
 
-Since `beta` can refer to either options, due to Steam's vague naming, it is commonplace to refer to the main branch as ***IL2CPP*** and the alternate branch as **Mono**. This is not an official naming, but it is widely used in the community. ex. `IL2CPP mod` - mod for the none or beta branch, `Mono branch` - alternate or alternate-beta.
+Back up your saves before switching. Going back restores the game files, not your saves ([what switching does to saves and mods](https://steamvaults.org/blog/steam-client-beta-vs-game-beta-branches#saves-mods-multiplayer)).
+
+Since `beta` can refer to either options, due to Steam's vague naming, it is commonplace to refer to the main branch as ***IL2CPP*** and the alternate branch as **Mono**. This is not an official naming, but it is widely used in the community. ex. `IL2CPP mod` - mod for the default or beta branch, `Mono branch` - alternate or alternate-beta.
 
 {{< figure src="betas.png" alt="Betas dialog in Steam" >}}
 
